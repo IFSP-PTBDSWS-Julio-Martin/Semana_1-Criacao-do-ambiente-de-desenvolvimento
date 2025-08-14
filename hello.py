@@ -33,4 +33,4 @@ def redirecionar():
 
 @app.route('/abortar')
 def abortar():
-    return abort(400)
+    return abort(404)
